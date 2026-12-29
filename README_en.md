@@ -6,6 +6,8 @@ remote sensing data and for radiative transfer calculations. The layout of the v
 
 [한국어](README.md)
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25735187-blue)](https://doi.org/10.5281/zenodo.25735187)
+
 ![pyPOV](docs/screen_en.png)
 
 ## Running
@@ -67,4 +69,9 @@ Ranges, definitions and data sources are in [Methods, quantities and materials](
 - The program is under the MIT License (`LICENSE`).
 - **The built-in OPAC 4.0 data are not covered by it and are for non-commercial use only** (`THIRD_PARTY_NOTICES.md`, `particleoptics/data/OPAC_NOTICE.txt`).
   Please cite Koepke et al. (2015) and Hess et al. (1998) when you publish results based on them.
-- See `CITATION.cff` for how to cite pyPOV and `CHANGELOG.md` for changes.
+- If you use pyPOV in your research, please cite it as follows (other formats: `CITATION.cff`).
+
+  > Lee, K.-H. (2026). pyPOV: Python Particle Optics and Visualization (Version 1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25735187
+
+  The DOI for all versions is [10.5281/zenodo.25735186](https://doi.org/10.5281/zenodo.25735186).
+- See `CHANGELOG.md` for changes.

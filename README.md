@@ -2,6 +2,8 @@
 
 [English](README_en.md)
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25735187-blue)](https://doi.org/10.5281/zenodo.25735187)
+
 **pyPOV (Python Particle Optics and Visualization)** 는 대기 입자(지름 0.1–100 µm, 파장 0.1–20 µm)의 산란, 흡수, 소산 특성을 계산하고, 값을 바꾸는 즉시 그림으로 보여 주는 Python 프로그램입니다.
 화면 구성(극좌표 지도, 3-D 곡면, 슬라이더)은 AnisView 의 기능을 참고했으며 그 코드는 쓰지 않았습니다.
 
@@ -66,4 +68,9 @@ Linux 에서는 `python3-tk` 패키지가 따로 필요할 수 있습니다. 영
 - 프로그램은 MIT 라이선스입니다(`LICENSE`).
 - **내장된 OPAC 4.0 자료는 MIT 에 들지 않으며 비상업적 용도로만 쓸 수 있습니다**(`THIRD_PARTY_NOTICES.md`, `particleoptics/data/OPAC_NOTICE.txt`).
   OPAC 의 값을 쓴 결과를 발표할 때는 Koepke et al. (2015)와 Hess et al. (1998)를 인용하십시오.
-- 인용 정보는 `CITATION.cff`, 판마다 바뀐 것은 `CHANGELOG.md` 에 있습니다.
+- 연구에 쓰셨으면 다음과 같이 인용해 주십시오. 다른 형식의 인용 정보는 `CITATION.cff` 에 있습니다.
+
+  > Lee, K.-H. (2026). pyPOV: Python Particle Optics and Visualization (Version 1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25735187
+
+  모든 판을 함께 가리키는 DOI 는 [10.5281/zenodo.25735186](https://doi.org/10.5281/zenodo.25735186) 입니다.
+- 판마다 바뀐 것은 `CHANGELOG.md` 에 있습니다.

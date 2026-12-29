@@ -4,6 +4,15 @@ type: software
 title: "pyPOV: Python Particle Optics and Visualization"
 version: "1.0"
 date-released: 2026-12-30
+doi: 10.5281/zenodo.25735187
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25735187
+    description: "Version 1.0"
+  - type: doi
+    value: 10.5281/zenodo.25735186
+    description: "All versions"
+repository-code: "https://github.com/envtech/pyPOV"
 license: MIT
 authors:
   - family-names: "Lee"
