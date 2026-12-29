@@ -1,0 +1,21 @@
+opac_components.csv and opac_nk.csv were taken from OPAC 4.0
+(Optical Properties of Aerosols and Clouds). The number concentrations of the
+aerosol types in particleoptics/opac.py come from the same package.
+
+FOR NON-COMMERCIAL USE ONLY. The authors state in the paper on OPAC 4.0:
+"For non-commercial use OPAC (4.0) is freely available". The Zenodo record
+lists the package as "Other (Public Domain)". This program follows the
+stricter of the two. The restriction applies to the OPAC data, not to the
+other parts of the program. For commercial use, ask the authors of OPAC.
+
+Changes: radii are converted to diameters and m = n - ik to n + ik in the
+program; minm, miam and micm hold the refractive indices and size
+distributions of MINN, MIAN and MICN. Cloud components are not included.
+
+Please cite:
+Koepke, P., J. Gasteiger, M. Hess (2015). Technical Note: Optical properties
+  of desert aerosol with non-spherical mineral particles: data incorporated to
+  OPAC. Atmos. Chem. Phys. 15, 5947-5956. doi:10.5194/acp-15-5947-2015
+Hess, M., P. Koepke, I. Schult (1998). Optical Properties of Aerosols and
+  Clouds: The Software Package OPAC. Bull. Am. Meteorol. Soc. 79, 831-844.
+Package: doi:10.5281/zenodo.7275005

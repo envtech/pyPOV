@@ -1,0 +1,40 @@
+# Source: OPAC 4.0, Koepke, P., J. Gasteiger, M. Hess (2015), Atmos. Chem. Phys. 15, 5947-5956; doi:10.5281/zenodo.7275005
+# Original OPAC: Hess, M., P. Koepke, I. Schult (1998), Bull. Am. Meteorol. Soc. 79, 831-844. For non-commercial use only.
+component,name,rh_percent,rmin_um,rmax_um,rmod_um,density_g_cm3,sigma_g
+inso,insoluble,0,0.005,20,0.471,2,2.51
+waso,water-soluble,0,0.005,20,0.0212,1.8,2.24
+waso,water-soluble,50,0.006,25,0.0262,1.42,2.24
+waso,water-soluble,70,0.0064,27.4,0.0285,1.33,2.24
+waso,water-soluble,80,0.0067,29.8,0.0306,1.27,2.24
+waso,water-soluble,90,0.0071,35,0.0348,1.18,2.24
+waso,water-soluble,95,0.0074,42.8,0.0399,1.12,2.24
+waso,water-soluble,98,0.0078,58.5,0.0476,1.07,2.24
+waso,water-soluble,99,0.0079,74.9,0.0534,1.05,2.24
+soot,soot,0,0.005,20,0.0118,1,2
+ssam,sea salt (acc.),0,0.005,20,0.209,2.2,2.03
+ssam,sea salt (acc.),50,0.0077,32.2,0.336,1.29,2.03
+ssam,sea salt (acc.),70,0.0085,36.3,0.378,1.2,2.03
+ssam,sea salt (acc.),80,0.009,39.9,0.416,1.15,2.03
+ssam,sea salt (acc.),90,0.0099,47.8,0.497,1.09,2.03
+ssam,sea salt (acc.),95,0.0108,58.5,0.605,1.05,2.03
+ssam,sea salt (acc.),98,0.0115,78.3,0.801,1.02,2.03
+ssam,sea salt (acc.),99,0.0118,98.5,0.995,1.01,2.03
+sscm,sea salt (coarse),0,0.005,60,1.75,2.2,2.03
+sscm,sea salt (coarse),50,0.0077,90.5,2.82,1.29,2.03
+sscm,sea salt (coarse),70,0.0085,100,3.17,1.21,2.03
+sscm,sea salt (coarse),80,0.009,100,3.49,1.15,2.03
+sscm,sea salt (coarse),90,0.0099,100,4.18,1.09,2.03
+sscm,sea salt (coarse),95,0.0108,100,5.11,1.05,2.03
+sscm,sea salt (coarse),98,0.0115,100,6.84,1.02,2.03
+sscm,sea salt (coarse),99,0.0118,100,8.59,1.01,2.03
+minm,mineral (nuclei),0,0.005,20,0.07,2.6,1.95
+miam,mineral (acc.),0,0.005,20,0.39,2.6,2
+micm,mineral (coarse),0,0.005,60,1.9,2.6,2.15
+suso,sulfate,0,0.005,20,0.0695,1.7,2.03
+suso,sulfate,50,0.0073,30.2,0.0983,1.25,2.03
+suso,sulfate,70,0.0079,33.6,0.109,1.18,2.03
+suso,sulfate,80,0.0084,36.4,0.118,1.14,2.03
+suso,sulfate,90,0.009,42.3,0.135,1.1,2.03
+suso,sulfate,95,0.0096,50.2,0.158,1.06,2.03
+suso,sulfate,98,0.0101,65.5,0.195,1.03,2.03
+suso,sulfate,99,0.0103,81.8,0.231,1.02,2.03
